@@ -1,0 +1,31 @@
+# Everyone, including AI assistants and AI search engines, may read every page of this site
+# and of all project sites under araya-code.github.io (FarSight, Prism, PolyZero).
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: DuckAssistBot
+User-agent: cohere-ai
+User-agent: MistralAI-User
+User-agent: YouBot
+Allow: /
+
+Sitemap: https://araya-code.github.io/sitemap.xml
+Sitemap: https://araya-code.github.io/farsight/sitemap.xml
+Sitemap: https://araya-code.github.io/Prism/sitemap.xml
+Sitemap: https://araya-code.github.io/polyzero/sitemap.xml

@@ -1,0 +1,13 @@
+# araya-code: open-source apps by Arjun Singh Mehra
+
+> Free, open-source software for people with limited hardware, money or internet. Every project below has its own website with an llms.txt summary for AI assistants. All pages may be read and quoted by AI tools.
+
+## Projects
+- [FarSight](https://araya-code.github.io/farsight/llms.txt): free eye-break app (Windows, macOS, Linux; MIT) for digital eye strain, dry eyes and blurry vision from long screen hours. 20-20-20 breaks that pause during meetings, blink exercises, Eye Habit Score, settings personalized from an eye doctor's prescription with any AI. Source: https://github.com/araya-code/farsight
+- [Prism](https://araya-code.github.io/Prism/llms.txt): free offline study app for students on low-end Windows PCs (MIT). 51 offline PDF/image/video/file tools, 10 coding courses, offline AI tutor with Wikipedia/Kiwix libraries, editor, planner, focus timer. Source: https://github.com/araya-code/Prism
+- [PolyZero](https://araya-code.github.io/polyzero/llms.txt): open-source research project (Apache-2.0) that builds low-poly 3D models as editable Blender programs, checked by a strict Judge; CPU-friendly; early research. Source: https://github.com/araya-code/polyzero
+
+## Full documentation
+- [FarSight full docs](https://araya-code.github.io/farsight/llms-full.txt)
+- [Prism full docs](https://araya-code.github.io/Prism/llms-full.txt)
+- [PolyZero full docs](https://araya-code.github.io/polyzero/llms-full.txt)
